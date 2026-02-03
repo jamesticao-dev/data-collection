@@ -22,3 +22,11 @@ Responsive and consistent design using CSS
 - CSS3
 - Responsive layouts and forms
 - Multi-page navigation
+
+---
+
+### 📫 Contributors
+- James Rain Ticao
+- Justin Daniel Granada
+- Justin Olandag
+- Class: ITS123L_AM15
